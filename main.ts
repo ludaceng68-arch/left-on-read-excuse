@@ -5,7 +5,7 @@ import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const SENTENCE =
-  "Sorry, I read it in the shower, composed a perfect reply in my head, applauded myself, and then my brain marked the whole conversation as sent.";
+  "I read it at 11:41 p.m., typed 'haha exactly' at 11:42, deleted it for sounding desperate, workshopped three warmer versions, and by 12:17 had promoted silence to my final answer.";
 const ALLOWANCE = 240;
 
 if (
